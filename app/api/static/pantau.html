@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <title>Pantau proyek | Kawan Brand</title>
+  <link rel="icon" href="/statis/favicon.svg?v=kawan-lime" type="image/svg+xml">
+  <link rel="stylesheet" href="/statis/style.css">
+  <link rel="stylesheet" href="/statis/office.css">
+  <link rel="stylesheet" href="/statis/pantau.css">
+  <script src="/statis/kantor2d.js" defer></script>
+  <script src="/statis/pantau.js" defer></script>
+</head>
+<body class="pantau">
+  <header class="masthead">
+    <div class="masthead-inner">
+      <span class="brand"><img class="brand-mark" src="/statis/brand-mark.svg" alt="" width="48" height="48"><span class="brand-name">Kawan Brand</span></span>
+      <span class="badge subtle">Pantau proyek (hanya baca)</span>
+    </div>
+  </header>
+  <main id="konten" class="main pantau-main">
+    <header class="pantau-head">
+      <p class="eyebrow">Tim brand Anda sedang bekerja</p>
+      <h1 id="pantau-nama">Memuat...</h1>
+      <p id="pantau-status" class="muted"></p>
+      <div class="meter" role="progressbar" aria-label="Langkah selesai" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><i id="pantau-meter"></i></div>
+    </header>
+    <section class="office-card" aria-labelledby="pantau-kantor"><h2 id="pantau-kantor" class="pantau-title">Kantor tim</h2><div id="pantau-rooms" class="office2d-stage"></div></section>
+    <div class="pantau-grid">
+      <section class="office-card" aria-labelledby="pantau-talk-title"><h2 id="pantau-talk-title" class="pantau-title">Percakapan tim</h2><div id="pantau-talk"></div></section>
+      <section class="office-card" aria-labelledby="pantau-msg-title"><h2 id="pantau-msg-title" class="pantau-title">Pesan untuk Anda</h2><div id="pantau-msg"></div></section>
+    </div>
+    <section class="office-card" aria-labelledby="pantau-konsep-title"><h2 id="pantau-konsep-title" class="pantau-title">Konsep logo</h2><div id="pantau-konsep"></div></section>
+    <section class="office-card" aria-labelledby="pantau-mockup-title" id="pantau-mockup-card" hidden><h2 id="pantau-mockup-title" class="pantau-title">Mockup</h2><div id="pantau-mockup"></div></section>
+    <p id="pantau-error" class="muted" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="foot"><span>Kawan Brand</span><span>Halaman ini diperbarui otomatis. Keputusan dan unduhan dilakukan bersama konsultan Anda.</span></footer>
+</body>
+</html>

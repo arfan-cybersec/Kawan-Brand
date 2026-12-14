@@ -1,0 +1,14 @@
+/* Halaman pantau klien (hanya baca). Memakai token warna dari style.css dan kartu kantor dari office.css. */
+.pantau-main { display: grid; gap: 16px; max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; }
+.pantau-head { display: grid; gap: 6px; }
+.pantau-head h1 { font: 700 clamp(26px, 4vw, 38px)/1.15 var(--font-display); }
+.pantau-head .meter { max-width: 520px; margin-top: 6px; }
+.pantau-title { margin-bottom: 10px; font: 700 18px/1.3 var(--font-display); }
+.pantau-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
+.pantau-quote { margin: 0 0 10px; padding: 10px 12px; border-left: 3px solid var(--accent-edge); background: var(--surface-2); }
+.pantau-quote small { display: block; margin-top: 4px; }
+.pantau-images { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.pantau-images figure { margin: 0; padding: 8px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); }
+.pantau-images figure.is-chosen { border-color: var(--accent-edge); box-shadow: 0 0 0 2px var(--accent-edge); }
+.pantau-images img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; }
+.pantau-images figcaption { margin-top: 6px; font-size: 13px; font-weight: 600; }

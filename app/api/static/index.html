@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kawan Brand: studio logo dan branding untuk konsultan dan usaha baru. Hasil wawancara klien disusun menjadi strategi brand, konsep logo, mockup, dan Brand Guideline. Termasuk Verifikasi Brand, yang mengecek apakah nama brand sudah dipakai dan apakah seluruh hasil kerja layak dipakai.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Kawan Brand | Logo, Branding, dan Verifikasi Brand</title>
+  <link rel="icon" href="/statis/favicon.svg?v=kawan-lime" type="image/svg+xml">
+  <link rel="stylesheet" href="/statis/style.css">
+  <link rel="stylesheet" href="/statis/office.css">
+  <script src="/statis/kantor2d.js" defer></script>
+  <script src="/statis/office.js" defer></script>
+  <script src="/statis/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+  <div id="loadbar" class="loadbar" hidden></div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="/" aria-label="Kawan Brand, beranda">
+        <img class="brand-mark" src="/statis/brand-mark.svg" alt="" width="48" height="48">
+        <span class="brand-name">Kawan Brand</span>
+      </a>
+      <nav class="top-nav" aria-label="Tampilan">
+        <button type="button" class="nav-item" data-view="beranda" data-keep>Beranda</button>
+        <button type="button" class="nav-item" data-view="studio" data-keep aria-current="page">Studio</button>
+        <button type="button" class="nav-item" data-view="office" data-keep>Agent</button>
+      </nav>
+      <div class="masthead-tools">
+        <details id="project-menu" class="project-menu">
+          <summary>Proyek Anda <span id="project-count" class="count"></span></summary>
+          <div class="project-panel">
+            <nav id="project-list" class="project-list" aria-label="Daftar proyek"><p class="muted">Belum ada proyek.</p></nav>
+            <div class="side-note">
+              <strong>Hasil berupa draf awal</strong>
+              <p>Tinjau sebelum dipakai. Verifikasi Brand membantu mengecek nama dan keabsahan hasil kerja; keputusan merek tetap di PDKI (DJKI).</p>
+            </div>
+          </div>
+        </details>
+        <button id="new-project" type="button" class="primary">Mulai Proyek</button>
+      </div>
+    </div>
+  </header>
+  <main id="konten" class="main">
+    <header class="topbar">
+      <div class="titlebox">
+        <div class="eyebrow-row">
+          <p class="eyebrow" id="crumb">Studio logo dan branding</p>
+          <span id="badge-status" class="badge"></span>
+          <span id="badge-mode" class="badge subtle"></span>
+        </div>
+        <h1 id="project-title">Selamat datang</h1>
+      </div>
+      <div class="top-actions">
+        <span id="top-buttons" class="top-buttons"></span>
+      </div>
+    </header>
+    <nav id="stepper" class="stepper" aria-label="Tahapan proyek" hidden></nav>
+    <div id="busy" class="busy" role="status" hidden><span class="spinner" aria-hidden="true"></span><span id="busy-text">Sedang memproses...</span></div>
+    <div class="layout">
+      <section id="stage" class="stage" aria-live="polite"></section>
+    </div>
+    <section id="office" class="office workspace" aria-label="Agent" hidden></section>
+    <footer class="foot"><span>Kawan Brand</span><span>Hasil berupa draf awal. Periksa lisensi font dan hak merek sebelum dipakai.</span></footer>
+  </main>
+  <dialog id="lightbox" class="lightbox" aria-label="Pratinjau gambar">
+    <div class="lightbox-bar"><strong id="lightbox-title"></strong><button type="button" id="lightbox-close" aria-label="Tutup pratinjau">Tutup</button></div>
+    <div class="lightbox-body"><img id="lightbox-image" alt=""></div>
+  </dialog>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
